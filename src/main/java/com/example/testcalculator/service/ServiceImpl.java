@@ -18,7 +18,7 @@ public class ServiceImpl implements Service {
         return total;
     }
     @Override
-    public int minus(int num1, int num2) {
+    public int minus(int num1, int num2)  {
         int total;
         total=num1-num2;
         return total;

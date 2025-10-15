@@ -31,7 +31,7 @@ public class ServiceImplParamTest {
 
     @MethodSource("provideArgumentsForTest")
     @ParameterizedTest
-    public void shouldReturnCorrectResultDivide(int num1, int num2) {
+    public void shouldReturnCorrectResultDivide(int num1, int num2)  {
         assertEquals(num1/num2,out.divide(num1, num2));
     }
 
